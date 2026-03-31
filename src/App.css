@@ -1,0 +1,133 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #f1f5f9;
+  }
+  
+  .app {
+    text-align: center;
+    margin-top: 80px;
+  }
+  
+  .title {
+    color: #0ea5e9;
+  }
+  
+  .card {
+    background: white;
+    padding: 25px;
+    width: 320px;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  }
+  
+  input {
+    display: block;
+    margin: 12px auto;
+    padding: 12px;
+    width: 90%;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+  }
+  
+  .payBtn {
+    background: #0ea5e9;
+    color: white;
+    width: 100%;
+  }
+  
+  .success {
+    font-size: 24px;
+    color: green;
+  }
+  
+  .safeRoom {
+    margin-top: 30px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 360px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  }
+  
+  .voiceBox {
+    margin: 15px 0;
+  }
+  
+  .mic {
+    width: 20px;
+    height: 20px;
+    margin: auto;
+    border-radius: 50%;
+    background: gray;
+  }
+  
+  .mic.active {
+    background: red;
+    animation: pulse 1s infinite;
+  }
+  
+  @keyframes pulse {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.5); opacity: 0.5; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+  
+  .sub {
+    color: #666;
+  }
+  
+  .reasons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .tag {
+    background: #ef4444;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 10px;
+    margin: 5px;
+    font-size: 12px;
+  }
+  
+  .insight {
+    margin-top: 10px;
+    color: #f59e0b;
+  }
+  
+  .buttons button {
+    margin: 10px;
+    padding: 10px 15px;
+  }
+  
+  .cancel {
+    background: red;
+    color: white;
+  }
+  
+  .proceed {
+    background: #0ea5e9;
+    color: white;
+  }
+  .loading {
+    margin-top: 100px;
+  }
+  
+  .scanner {
+    width: 200px;
+    height: 4px;
+    margin: 20px auto;
+    background: linear-gradient(90deg, transparent, #0ea5e9, transparent);
+    animation: scan 1.5s infinite;
+  }
+  
+  @keyframes scan {
+    0% { transform: translateX(-100px); }
+    50% { transform: translateX(100px); }
+    100% { transform: translateX(-100px); }
+  }
